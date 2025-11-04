@@ -1,0 +1,9 @@
+{
+  "text_encoder": "tfidf_svd",
+  "model_type": "lightgbm",
+  "metrics": {
+    "rmsle": 0.5494854958275205,
+    "rmse": 32.583719842783566,
+    "r2_on_log": 0.4576229724680396
+  }
+}
